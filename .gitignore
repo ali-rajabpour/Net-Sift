@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# net-sift runtime: search sessions are user data, never committed
+.net-sift/
+sessions/
+
+# local env / secrets
+.env
+.env.*
+!.env.example
+
+
+# OS
+.DS_Store
